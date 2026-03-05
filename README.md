@@ -11,7 +11,7 @@ Phosphor aims to be a clean, fast, and intuitive alternative to existing Git GUI
 - Clone repositories from GitHub, GitLab, or any Git remote
 - Branch management — create, rename, delete, checkout
 - Staging area with individual file, hunk, and line-level control
-- Coloured unified and side-by-side diffs
+- Colored unified and side-by-side diffs
 - Interactive commit graph with branch lanes
 - Commit, amend, revert, cherry-pick, stash
 - Rebase (including interactive rebase)
@@ -43,7 +43,7 @@ Phosphor aims to be a clean, fast, and intuitive alternative to existing Git GUI
 
 ```bash
 # 1. Clone the repository.
-git clone https://github.com/your-username/phosphor.git
+git clone https://github.com/Raphael863/phosphor.git
 cd phosphor
 
 # 2. Make sure VCPKG_ROOT is set.
